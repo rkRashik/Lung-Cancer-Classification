@@ -1,5 +1,88 @@
-# Ignore dataset folder
-Lung_dataset_21000/
-
-# Ignore zip file
+﻿@"
+# Local datasets
+assets/Lung_dataset_21000/
+dataset/
+datasets/
+data/
 *.zip
+*.rar
+*.7z
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Large model outputs
+*.h5
+*.keras
+*.pth
+*.pt
+*.pkl
+models/
+checkpoints/
+runs/
+logs/
+"@ | Set-Content -Encoding UTF8 .gitignore
+# datasets and large local assets
+assets/Lung_dataset_21000/
+assets/
+*.zip
+*.rar
+*.7z
+
+# model/checkpoint/output files
+*.h5
+*.keras
+*.pth
+*.pt
+*.pkl
+*.joblib
+outputs/
+runs/
+checkpoints/
+models/
+
+# notebook/system cache
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+
+# datasets and large local assets
+assets/
+*.zip
+*.rar
+*.7z
+
+# model/checkpoint/output files
+*.h5
+*.keras
+*.pth
+*.pt
+*.pkl
+*.joblib
+outputs/
+runs/
+checkpoints/
+models/
+
+# notebook/system cache
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
